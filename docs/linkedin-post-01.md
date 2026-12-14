@@ -9,10 +9,10 @@
 > propio, no en un acierto: es lo que hace que un posteo técnico no suene a folleto.
 >
 > **Lo que lo hace bueno de verdad** es la causa: el modelo no se rompió por un caso raro,
-> se rompió porque el equipo empezó a resolver más trabajo. Un supuesto de diseño que era
-> cierto con poco volumen dejó de serlo con mucho. Eso no lo cuenta casi nadie, porque
-> obliga a admitir que el error propio salió a la luz gracias a que las cosas salieron
-> bien.
+> se rompió porque el equipo empezó a resolver más trabajo. Y el supuesto nunca estuvo en
+> el contrato —siempre se pudo volver a un mismo predio—: estaba apoyado en los datos, que
+> todavía no mostraban una repetición. Eso no lo cuenta casi nadie, porque obliga a admitir
+> que el error propio salió a la luz gracias a que las cosas salieron bien.
 
 ---
 
@@ -48,7 +48,7 @@ Lo que destapó el error no fue un caso raro ni un pico de carga. Fue que empeza
 
 Trabajamos sobre predios. El predio es el lugar físico, y puede agrupar uno o varios establecimientos: un jardín y una secundaria funcionando en el mismo terreno cuentan como un solo predio. El cliente nos entrega incidencias, y cada incidencia describe el trabajo a hacer ahí: un mantenimiento, una reingeniería, una mudanza. Adentro de la incidencia se agendan los cronogramas, con la fecha y el nombre de quien lo va a resolver.
 
-Cuando modelé el sistema, el código del predio era la clave única. Un predio, un registro. Con el volumen de entonces eso era cierto: un mismo predio no nos volvía dos veces.
+Cuando modelé el sistema, el código del predio era la clave única. Un predio, un registro. Nada en el contrato decía que fuera así: siempre se pudo volver a un mismo predio. Pero en los datos que tenía no había un solo caso que lo contradijera, porque con el volumen de entonces un predio no nos volvía dos veces.
 
 Después el equipo empezó a resolver bastante más, y el cliente empezó a devolvernos predios que ya habíamos atendido, meses más tarde y con una incidencia nueva. Casi siempre un mantenimiento. A veces una mudanza de establecimiento, un cierre por falta de alumnos, una reinstalación después de un accidente en el lugar.
 
@@ -60,7 +60,7 @@ No salió gratis. Buscar por código a secas pasó a ser ambiguo, así que cualq
 
 Cambiar la identidad de una entidad con años de datos encima obliga a revisar todo lo que la consulta. Es lo que más caro me salió aplicar tarde.
 
-Lo que me quedó: el modelo no estaba mal, estaba calibrado para un volumen que dejamos atrás. Los supuestos que uno hace cuando el sistema es chico tienen fecha de vencimiento, y no avisan.
+Lo que me quedó: el supuesto no se apoyaba en el contrato, se apoyaba en los datos que tenía hasta ese momento. Y que algo no aparezca en los datos no prueba que el dominio lo prohíba: puede estar esperando volumen.
 
 Escribí esta y ocho decisiones más, con lo que costó cada una, en un caso de estudio público. Sin código y sin datos del cliente:
 github.com/GriffithFan/carrot-caso-de-estudio
@@ -81,8 +81,9 @@ distingue de un posteo de manual. Mi recomendación es dejarlo largo.
 ## Qué responder en los comentarios
 
 **«¿Por qué no lo modelaste con clave compuesta desde el principio?»**
-Porque cuando se modeló, el volumen era otro y un mismo predio no volvía. El supuesto era
-correcto para ese momento. No fue un descuido, fue un supuesto que venció.
+Porque en los datos de entonces no había un solo predio repetido y lo leí como que no
+pasaba. El contrato sí lo permitía; lo que me faltaba era un caso que me lo mostrara. No
+fue un descuido, fue un supuesto apoyado en la evidencia que había.
 
 **«¿De qué cliente se trata?»**
 No se nombra. El caso de estudio tampoco lo nombra, y eso es parte de por qué se puede
