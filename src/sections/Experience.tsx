@@ -50,8 +50,9 @@ const experiences: ExperienceItem[] = [
       "Armado de equipos a medida: elección de componentes compatibles según el uso y el presupuesto de cada cliente, montaje y puesta a punto.",
       "Diagnóstico y reparación de fallas de hardware, recambio de piezas, limpieza y mantenimiento preventivo.",
       "Instalación de sistema operativo, controladores y software antes de la entrega, y asesoramiento sobre qué equipo convenía para cada uso.",
+      "Desarrollo del sitio del comercio en WordPress, con código propio: carrusel de productos destacados en la portada, buscador y listado de productos.",
     ],
-    technologies: ["Hardware de PC", "Diagnóstico de fallas", "Armado a medida", "Atención al cliente"]
+    technologies: ["Hardware de PC", "Diagnóstico de fallas", "Armado a medida", "WordPress", "Atención al cliente"]
   }
 ]
 

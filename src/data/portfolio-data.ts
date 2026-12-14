@@ -198,6 +198,14 @@ export const projects: Project[] = [
     github: "https://github.com/GriffithFan/tienda_de_ropa_online",
     demo: "https://tienda-de-ropa-online.vercel.app",
   },
+  {
+    id: 9,
+    scope: "otros",
+    title: "Sitio de catálogo para MikkaHard",
+    problem: "El comercio no tenía dónde mostrar el catálogo fuera del mostrador.",
+    description: "Sitio de ventas sobre WordPress, resuelto con código propio en vez de un constructor visual. Carrusel de productos destacados en la portada, buscador y listado de productos con su ficha.",
+    tags: ["WordPress", "PHP", "JavaScript", "CSS"],
+  },
 ]
 
 // Elegidos a mano: el código de los sistemas internos es privado.

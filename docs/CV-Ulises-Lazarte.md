@@ -48,6 +48,7 @@ Venta de componentes y de computadoras armadas a medida, con el servicio técnic
 - Armado de equipos a medida: elección de componentes compatibles según el uso y el presupuesto de cada cliente, montaje y puesta a punto.
 - Diagnóstico y reparación de fallas de hardware, recambio de piezas, limpieza y mantenimiento preventivo.
 - Instalación de sistema operativo, controladores y software antes de la entrega, y asesoramiento en la venta.
+- Desarrollo del sitio del comercio en WordPress, con código propio: carrusel de productos destacados, buscador y listado de productos.
 
 ---
 
@@ -80,6 +81,10 @@ Genera actas en Word a partir de los datos de cada caso; procesa listas, retoma 
 **App móvil de evidencias en campo**  
 App Android que genera un ZIP con las fotos y PDF del trabajo nombrados según cada apartado del formulario.  
 *TypeScript, Capacitor, Android*
+
+**Sitio de catálogo para MikkaHard**  
+Sitio de ventas sobre WordPress, resuelto con código propio en vez de un constructor visual: carrusel de productos destacados en la portada, buscador y listado de productos.  
+*WordPress, PHP, JavaScript, CSS*
 
 **Tienda online de indumentaria** — en producción: [tienda-de-ropa-online.vercel.app](https://tienda-de-ropa-online.vercel.app)  
 Catálogo, carrito, autenticación y pasarela de pagos, con panel administrativo de inventario, productos y órdenes.  
