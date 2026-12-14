@@ -156,7 +156,7 @@ muestra el trabajo sin afirmar una relación laboral que no existió.
   está escrito: alcanza con un posteo contando una de las nueve decisiones y enlazarlo.
 - **Aptitudes.** Fijar las 3 principales: Automatización de procesos, TypeScript,
   Gestión de operaciones. Sacar las que quedaron del autocompletado y no son suyas.
-- **Portada.** Hay una hecha en `docs/linkedin-cover.html`, sin subir.
+- **Portada.** Lista en `docs/linkedin-cover.png`, sin subir. Ver la sección 8.
 
 ---
 
@@ -172,3 +172,69 @@ cliente del sector.
 Decirlo suma: no es sólo que está en producción, es que tuvo valor comercial comprobado.
 Atribuirle la venta a la empresa lo hace más creíble, no menos. Por lo mismo va como
 logro dentro de la experiencia en THNET, no como trabajo freelance.
+
+---
+
+## 8. Qué imagen va en cada lugar
+
+La regla que manda: **un hueco vacío no cuesta nada; una imagen de stock cuesta
+credibilidad.** El perfil dice "coordino la operación y escribo el sistema". Una foto
+genérica de un rack o de gente señalando un monitor lo desmiente en medio segundo.
+
+La segunda regla es la de siempre: **ninguna captura real.** Todas muestran nombres de
+escuelas, de técnicos y códigos de predio. Lo mismo vale para el control de flota
+(patentes, deudas, personas).
+
+### Lo que ya está hecho
+
+| Dónde | Archivo | Medida |
+|---|---|---|
+| Portada del perfil | `docs/linkedin-cover.png` | 1584 × 396 |
+| Imagen del posteo 1 | `docs/linkedin-post-01-imagen.png` | 2400 × 3000 (4:5) |
+| Vista previa del portfolio | `public/og-image.png` (ya en el sitio) | 1200 × 630 |
+
+Las tres comparten paleta y tipografías con el sitio (Newsreader + IBM Plex, papel cálido,
+acento terracota). Quien salte del posteo al perfil y del perfil al portfolio reconoce el
+mismo mundo, que es la mitad del trabajo.
+
+### Foto de perfil
+
+No hace falta un estudio. Pared lisa, luz de ventana **de costado** (nunca de frente ni a
+contraluz), de los hombros para arriba, la cara ocupando más o menos el 60 % del cuadro,
+mirando a la cámara. Cuadrada, 400 × 400 como mínimo. Sin lentes de sol, sin gorra, sin
+recortar una foto grupal.
+
+### Destacado
+
+Tres ítems, en este orden. Las imágenes salen solas:
+
+1. **El portfolio** — toma la `og-image.png` del sitio.
+2. **El caso de estudio** — GitHub arma una tarjeta automática. Se puede reemplazar por una
+   propia en *Settings → Social preview* (1280 × 640).
+3. **El CV en PDF** — se sube como documento; LinkedIn muestra la primera página.
+
+### Experiencia
+
+Los medios de cada puesto van colapsados y casi nadie los abre, así que no conviene
+invertir ahí. Lo justo:
+
+- **THNET — coordinación:** enlazar el caso de estudio. Nada más.
+- **THNET — mesa de ayuda:** vacío. No hay nada publicable y no pasa nada.
+- **MikkaHard:** acá sí hay material propio y sin problema de confidencialidad. Una foto de
+  una PC armada sobre el mostrador vale más que cualquier gráfico. Si quedó alguna captura
+  del sitio, o si sigue en pie, va también; si se cayó, probar en `web.archive.org`.
+
+### Proyectos
+
+- **Sistema de gestión de operaciones:** la tarjeta del posteo 1 + el caso de estudio.
+- **App móvil de evidencias:** vacío. Toda captura muestra datos reales.
+- **Control de flota:** vacío, sólo texto. Patentes y deudas no se publican.
+- **Habilitación documental:** vacío.
+- **Sitio de MikkaHard:** captura del sitio.
+
+### La única inversión que cambiaría el perfil
+
+Levantar una instancia local con **datos inventados** y capturar tres o cuatro pantallas.
+Es lo único que permite mostrar el producto de verdad, y una captura de interfaz propia
+convence más que cualquier diagrama. Lleva trabajo y hay que revisar cada captura al
+detalle, pero es el salto grande que queda pendiente.

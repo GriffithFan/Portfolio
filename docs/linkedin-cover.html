@@ -1,160 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
 <title>Portada LinkedIn — Ulises Lazarte</title>
 <!--
-  Portada de LinkedIn, 1584 x 396 (la medida que pide LinkedIn).
+  Portada de LinkedIn, 1584 x 396.
 
-  Dos cosas condicionan el diseño y por eso el texto está donde está:
+  Dos restricciones mandan el diseño:
+  1. LA FOTO DE PERFIL tapa unos 400 x 200 px de la esquina inferior izquierda.
+  2. EN CELULAR se recortan los costados: se ve la franja central, ~520 a 1320 px.
+     Por eso el nombre y la bajada viven ahí adentro, y la columna de tecnologías
+     (decorativa) queda afuera a propósito.
 
-  1. LA FOTO DE PERFIL TAPA LA ESQUINA INFERIOR IZQUIERDA. En escritorio el avatar
-     se monta sobre unos 400 x 200 px de esa esquina. Ahí no va nada que importe
-     (en la versión anterior caía justo encima del bloque de código).
-  2. EN CELULAR SE RECORTAN LOS COSTADOS. Se ve aproximadamente la franja central,
-     así que el nombre y la bajada viven entre los 520 y los 1320 px.
-
-  El botón "Ver zonas seguras" dibuja las dos guías. Apagalo antes de capturar.
-
-  Para exportar: abrir en el navegador al 100% de zoom y capturar el recuadro.
+  Misma paleta y tipografías que el portfolio y que la og-image del sitio.
+  El botón "Ver zonas seguras" dibuja las guías; apagalo antes de capturar.
 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  body {
-    display: flex; flex-direction: column; align-items: center; gap: 18px;
-    min-height: 100vh; padding: 28px;
-    background: #111418;
-    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
-    color: #cbd5e1;
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --paper:#f6f5f1; --ink:#161614; --muted:#585752;
+    --faint:#84837d; --line:#d6d4cb; --accent:#c2410c;
   }
-
-  .portada {
-    width: 1584px; height: 396px; position: relative; overflow: hidden;
-    background:
-      radial-gradient(1100px 420px at 72% 38%, #1d3b63 0%, transparent 62%),
-      linear-gradient(120deg, #0b1220 0%, #101b2e 46%, #16253c 100%);
-    box-shadow: 0 24px 70px rgba(0,0,0,.45);
+  body{
+    display:flex;flex-direction:column;align-items:center;gap:20px;
+    padding:32px;background:#1a1a18;color:#a6a59e;
+    font-family:'IBM Plex Sans',system-ui,sans-serif;
   }
-
-  /* Motivo: nodos conectados. Evoca sitios en territorio, y no el típico
-     snippet de código, que además es lo primero que tapa el avatar. */
-  .red { position: absolute; inset: 0; opacity: .5; }
-
-  /* Halo tenue detrás del texto, para que siempre tenga contraste. */
-  .halo {
-    position: absolute; left: 470px; top: 60px; width: 900px; height: 280px;
-    background: radial-gradient(closest-side, rgba(10,16,28,.75), transparent);
-    filter: blur(6px);
+  .portada{
+    width:1584px;height:396px;position:relative;overflow:hidden;
+    background:var(--paper);
   }
-
-  .texto { position: absolute; left: 560px; top: 104px; width: 800px; }
-
-  .eyebrow {
-    font-size: 15px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase;
-    color: #6ea8e8; margin-bottom: 14px;
+  .texto{position:absolute;left:560px;top:96px;width:790px}
+  .eyebrow{
+    font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+    font-size:15px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--faint);margin-bottom:20px;
   }
+  .nombre{
+    font-family:'Newsreader',Georgia,serif;font-weight:400;
+    font-size:72px;line-height:1;letter-spacing:-.015em;color:var(--ink);
+    margin-bottom:20px;
+  }
+  .bajada{font-size:22px;line-height:1.4;color:var(--muted)}
+  .regla{width:96px;height:3px;background:var(--accent);margin-top:26px}
 
-  .nombre {
-    font-size: 62px; font-weight: 800; letter-spacing: -.02em; line-height: 1;
-    color: #fff; margin-bottom: 14px;
+  /* Decoración: fuera de la franja que se ve en celular, a propósito. */
+  .stack{
+    position:absolute;right:88px;top:112px;text-align:right;
+    font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+    font-size:16px;line-height:2.1;color:var(--faint);
   }
+  .hairline{position:absolute;left:0;right:0;top:0;height:1px;background:var(--line)}
+  .hairline.b{top:auto;bottom:0}
 
-  .bajada { font-size: 23px; font-weight: 500; color: #a9bdd6; margin-bottom: 26px; }
+  .guias{position:absolute;inset:0;display:none}
+  body.guias .guias{display:block}
+  .zona-foto{
+    position:absolute;left:0;bottom:0;width:400px;height:200px;
+    background:rgba(194,65,12,.14);border:2px dashed rgba(194,65,12,.6);
+  }
+  .zona-movil{
+    position:absolute;left:520px;top:0;width:800px;height:100%;
+    border-left:2px dashed rgba(22,22,20,.35);border-right:2px dashed rgba(22,22,20,.35);
+  }
+  .guias span{
+    position:absolute;left:10px;top:10px;font-size:13px;color:#161614;
+    font-family:'IBM Plex Mono',monospace;
+  }
+  button{
+    font:inherit;font-size:14px;padding:9px 16px;border:1px solid #3a3a36;
+    background:#232320;color:#d6d4cb;cursor:pointer;
+  }
+  .nota{font-size:14px;max-width:1000px;text-align:center;line-height:1.6}
 
-  .chips { display: flex; gap: 10px; flex-wrap: wrap; }
-  .chip {
-    font-size: 14px; font-weight: 600; color: #bcd4f0;
-    padding: 7px 15px; border-radius: 999px;
-    border: 1px solid rgba(124,164,214,.42);
-    background: rgba(124,164,214,.10);
-  }
-
-  /* Guías: NO forman parte de la imagen final. */
-  .guias { position: absolute; inset: 0; display: none; }
-  body.guias .guias { display: block; }
-  .zona-foto {
-    position: absolute; left: 0; bottom: 0; width: 400px; height: 200px;
-    background: rgba(239,68,68,.20); border: 2px dashed rgba(239,68,68,.75);
-  }
-  .zona-movil {
-    position: absolute; left: 500px; top: 0; width: 840px; height: 100%;
-    background: rgba(34,197,94,.10); border: 2px dashed rgba(34,197,94,.7);
-  }
-  .guias span {
-    position: absolute; font-size: 12px; font-weight: 700; color: #fff;
-    background: rgba(0,0,0,.6); padding: 3px 8px; border-radius: 4px;
-  }
-
-  .barra { display: flex; gap: 10px; align-items: center; }
-  button {
-    font: inherit; font-size: 13px; padding: 9px 16px; border-radius: 8px;
-    border: 1px solid #2c3a4d; background: #16202e; color: #cbd5e1; cursor: pointer;
-  }
-  button:hover { background: #1d2a3c; }
-  .nota { font-size: 12px; color: #64748b; max-width: 1584px; line-height: 1.6; }
+  /* Abrir con ?export para capturar sólo la portada, sin el cromo de la página. */
+  body.export{padding:0;gap:0;background:var(--paper)}
+  body.export button,body.export .nota{display:none}
 </style>
 </head>
 <body>
-
-<div class="portada" id="portada">
-  <svg class="red" viewBox="0 0 1584 396" preserveAspectRatio="none" aria-hidden="true">
-    <g stroke="#4f7fb5" stroke-width="1.1" opacity=".55" fill="none">
-      <path d="M120 300 L210 214 L318 250 L402 150 L300 96"/>
-      <path d="M210 214 L150 120 L300 96"/>
-      <path d="M318 250 L430 306 L520 238"/>
-      <path d="M402 150 L520 238"/>
-      <path d="M1290 96 L1390 160 L1330 268 L1214 296 L1160 200 L1290 96"/>
-      <path d="M1390 160 L1490 250"/>
-      <path d="M1160 200 L1060 250"/>
-    </g>
-    <g fill="#8fbdf0">
-      <circle cx="120" cy="300" r="5"/><circle cx="210" cy="214" r="4"/>
-      <circle cx="318" cy="250" r="4"/><circle cx="402" cy="150" r="5"/>
-      <circle cx="300" cy="96"  r="4"/><circle cx="150" cy="120" r="3.5"/>
-      <circle cx="430" cy="306" r="3.5"/><circle cx="520" cy="238" r="4"/>
-      <circle cx="1290" cy="96" r="4"/><circle cx="1390" cy="160" r="5"/>
-      <circle cx="1330" cy="268" r="4"/><circle cx="1214" cy="296" r="3.5"/>
-      <circle cx="1160" cy="200" r="4"/><circle cx="1490" cy="250" r="3.5"/>
-      <circle cx="1060" cy="250" r="3"/>
-    </g>
-  </svg>
-
-  <div class="halo"></div>
+<div class="portada">
+  <div class="hairline"></div>
+  <div class="hairline b"></div>
 
   <div class="texto">
-    <!-- OPCIÓN B (la puesta): una frase que se entiende en dos segundos. -->
-    <div class="eyebrow">Operaciones técnicas · Desarrollo</div>
+    <div class="eyebrow">Operaciones de campo · Desarrollo</div>
     <div class="nombre">Ulises Lazarte</div>
-    <div class="bajada">Automatizo lo que gestiono</div>
-    <div class="chips">
-      <span class="chip">Operaciones de campo</span>
-      <span class="chip">Sistemas internos</span>
-      <span class="chip">Automatización</span>
-    </div>
+    <div class="bajada">Coordino operaciones de campo y escribo los sistemas que las gestionan.</div>
+    <div class="regla"></div>
+  </div>
 
-    <!-- OPCIÓN A, más explícita. Para usarla, reemplazar la bajada y los chips por:
-           bajada: "Coordino operaciones de campo y construyo los sistemas que las gestionan"
-           chips : Next.js · TypeScript · PostgreSQL · Python · Automatización
-         Con esa bajada conviene bajar .bajada a 20px para que entre en un solo renglón. -->
+  <div class="stack">
+    Next.js<br>TypeScript<br>PostgreSQL<br>Python
   </div>
 
   <div class="guias">
-    <div class="zona-foto"><span style="left:10px; top:10px">Tapado por la foto de perfil</span></div>
-    <div class="zona-movil"><span style="left:10px; top:10px">Visible en celular</span></div>
+    <div class="zona-foto"><span>Tapado por la foto de perfil</span></div>
+    <div class="zona-movil"><span>Visible en celular</span></div>
   </div>
 </div>
 
-<div class="barra">
-  <button onclick="document.body.classList.toggle('guias')">Ver zonas seguras</button>
-</div>
-
-<p class="nota">
-  1584 × 396. Capturá el recuadro al 100 % de zoom, con las guías apagadas.
-  Nada importante va en la esquina inferior izquierda (la tapa tu foto) ni fuera de la
-  franja central (se recorta en celular).
-</p>
-
+<button onclick="document.body.classList.toggle('guias')">Ver zonas seguras</button>
+<p class="nota">1584 × 396. Nada importante va en la esquina inferior izquierda (la tapa tu
+foto) ni fuera de la franja central (se recorta en celular).</p>
+<script>
+  if (location.search.indexOf('export') !== -1) document.body.classList.add('export');
+</script>
 </body>
 </html>
