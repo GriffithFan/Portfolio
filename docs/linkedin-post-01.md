@@ -1,4 +1,4 @@
-# Posteo 1 — La clave única que no era única
+# Posteo 1 — El supuesto que venció cuando empezamos a producir más
 
 > Primer posteo del perfil. Sale de la **decisión 2** del caso de estudio público
 > (`github.com/GriffithFan/carrot-caso-de-estudio`).
@@ -7,16 +7,34 @@
 > persona y no al código: un técnico pierde el crédito de un trabajo que hizo. Eso se
 > entiende sin ser programador, que es la mitad de tus contactos. Y termina en un error
 > propio, no en un acierto: es lo que hace que un posteo técnico no suene a folleto.
+>
+> **Lo que lo hace bueno de verdad** es la causa: el modelo no se rompió por un caso raro,
+> se rompió porque el equipo empezó a resolver más trabajo. Un supuesto de diseño que era
+> cierto con poco volumen dejó de serlo con mucho. Eso no lo cuenta casi nadie, porque
+> obliga a admitir que el error propio salió a la luz gracias a que las cosas salieron
+> bien.
+
+---
+
+## El vocabulario, para que el posteo sea exacto
+
+| Término | Qué es |
+|---|---|
+| **CUE** | Identificador del establecimiento: jardín, primaria, secundaria. |
+| **Predio** | Identificador del lugar físico. **Puede agrupar uno o varios CUE.** |
+| **Incidencia** | El trabajo a realizar sobre ese predio —mantenimiento, reinstalación, reingeniería, mudanza— con los comentarios de los auditores y las notas. |
+| **Cronograma** | La instancia con fecha y el nombre de quien la va a resolver. Vive **dentro** de la incidencia. |
+
+La cadena, entonces, es: el cliente entrega **incidencias ligadas a un predio**, y dentro
+de cada incidencia se agendan los **cronogramas**.
 
 ---
 
 ## Formato
 
-- Los **primeros dos renglones** son lo único que se ve antes del «ver más». El resto se
-  lee sólo si esos dos funcionan.
+- Los **primeros dos renglones** son lo único que se ve antes del «ver más».
 - Renglón en blanco entre párrafos. LinkedIn no los agrega.
-- El enlace **va en el cuerpo**, no en un comentario: lo de poner el link aparte para
-  «no perder alcance» hace rato que no cambia nada y le resta claridad al posteo.
+- El enlace **va en el cuerpo**, no en un comentario aparte.
 - Tres etiquetas al final, no diez.
 
 ---
@@ -26,23 +44,25 @@
 ```text
 Un técnico perdió el crédito de un trabajo que sí había hecho.
 
-No fue un error de cálculo. Fue una decisión de modelado que yo había tomado un año antes, cuando el sistema tenía diez registros y todo parecía obvio.
+Lo que destapó el error no fue un caso raro ni un pico de carga. Fue que empezamos a producir más.
 
-El código de la escuela era la clave única. Un código, un registro. Tiene sentido: el código identifica a la escuela.
+Trabajamos sobre predios. El predio es el lugar físico, y puede agrupar uno o varios establecimientos: un jardín y una secundaria funcionando en el mismo terreno cuentan como un solo predio. El cliente nos entrega incidencias, y cada incidencia describe el trabajo a hacer ahí: un mantenimiento, una reingeniería, una mudanza. Adentro de la incidencia se agendan los cronogramas, con la fecha y el nombre de quien lo va a resolver.
 
-El problema es que el cliente abre trabajos distintos sobre la misma escuela a lo largo del tiempo. Un mantenimiento en marzo, una reingeniería en noviembre. Con el código como clave única, la única salida era reusar el registro y pisar el trabajo anterior.
+Cuando modelé el sistema, el código del predio era la clave única. Un predio, un registro. Con el volumen de entonces eso era cierto: un mismo predio no nos volvía dos veces.
 
-Y pisarlo borraba el rastro de quién lo había hecho. Al archivar un predio ya facturado se perdía el técnico que lo había resuelto, y con él su lugar en el ranking y en la liquidación.
+Después el equipo empezó a resolver bastante más, y el cliente empezó a devolvernos predios que ya habíamos atendido, meses más tarde y con una incidencia nueva. Casi siempre un mantenimiento. A veces una mudanza de establecimiento, un cierre por falta de alumnos, una reinstalación después de un accidente en el lugar.
 
-Lo corregimos: el código dejó de ser único. Hoy la identidad es el par código + incidencia, y toda la resolución pasa por una sola función.
+Con el código del predio como clave única, la única salida era reusar el registro y pisar la incidencia vieja. Y pisarla borraba el rastro del trabajo anterior: al archivar un predio ya facturado se perdía el técnico que lo había resuelto, y con él su lugar en el ranking y en la liquidación.
+
+El código dejó de ser único. Hoy la identidad es el par predio + incidencia, y toda la resolución pasa por una sola función.
 
 No salió gratis. Buscar por código a secas pasó a ser ambiguo, así que cualquier proceso que lea un código de un archivo del cliente tiene que desambiguar o se queda con un registro al azar. Los scripts que corren una sola vez sobre datos reales ahora abortan si el par no identifica exactamente una fila.
 
-Es la decisión que más me enseñó y la que más caro salió aplicar tarde. Cambiar la identidad de una entidad con años de datos encima obliga a revisar todo lo que la consulta.
+Cambiar la identidad de una entidad con años de datos encima obliga a revisar todo lo que la consulta. Es lo que más caro me salió aplicar tarde.
 
-Lo que me quedó: un identificador que viene de otro sistema identifica lo que a ese sistema le importa. No necesariamente lo que al mío le importa.
+Lo que me quedó: el modelo no estaba mal, estaba calibrado para un volumen que dejamos atrás. Los supuestos que uno hace cuando el sistema es chico tienen fecha de vencimiento, y no avisan.
 
-Escribí esta y ocho decisiones más, con lo que costó cada una, en un caso de estudio público. Sin código, sin datos del cliente:
+Escribí esta y ocho decisiones más, con lo que costó cada una, en un caso de estudio público. Sin código y sin datos del cliente:
 github.com/GriffithFan/carrot-caso-de-estudio
 
 #Arquitectura #Backend #PostgreSQL
@@ -50,21 +70,24 @@ github.com/GriffithFan/carrot-caso-de-estudio
 
 ---
 
-## Si querés una versión más corta
+## Si lo querés más corto
 
-Para la mitad de largo, cortar desde «No salió gratis» hasta «revisar todo lo que la
-consulta», y empalmar directo con «Lo que me quedó». Se pierde la parte honesta —lo que
-costó— que es justamente lo que lo distingue de un posteo de manual. Mi recomendación es
-dejarlo largo.
+Cortar el párrafo que empieza en «No salió gratis» y empalmar directo con «Cambiar la
+identidad…». Se pierde la parte que detalla el costo, que es justamente lo que lo
+distingue de un posteo de manual. Mi recomendación es dejarlo largo.
 
 ---
 
 ## Qué responder en los comentarios
 
-Si alguien pregunta por qué no se resolvió con una clave compuesta desde el principio: la
-respuesta honesta es que cuando se modeló, el cliente todavía no abría incidencias
-repetidas sobre el mismo establecimiento. El requisito apareció después. No fue un
-descuido de diseño, fue un dominio que cambió.
+**«¿Por qué no lo modelaste con clave compuesta desde el principio?»**
+Porque cuando se modeló, el volumen era otro y un mismo predio no volvía. El supuesto era
+correcto para ese momento. No fue un descuido, fue un supuesto que venció.
 
-Si alguien pregunta de qué cliente se trata: no se nombra. El caso de estudio tampoco lo
-nombra, y eso es parte de por qué se puede publicar.
+**«¿De qué cliente se trata?»**
+No se nombra. El caso de estudio tampoco lo nombra, y eso es parte de por qué se puede
+publicar.
+
+**«¿Y si vuelve el mismo predio con la misma incidencia?»**
+No pasa: la incidencia es el trabajo concreto, se abre una vez y se cierra. Lo que vuelve
+es el predio, con una incidencia distinta.
