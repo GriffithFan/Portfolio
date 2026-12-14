@@ -2,7 +2,7 @@
 ## Coordinador de Operaciones Técnicas en THNET · Desarrollo de sistemas internos y automatización · Redes · Next.js · TypeScript · Python · Técnico electromecánico
 
 **Buenos Aires, Argentina**  
-Email: ulises@thnet.com.ar | Tel: +54 3965576959  
+Email: ulises@thnet.com.ar | WhatsApp: [+54 3865 576959](https://wa.me/5493865576959)  
 LinkedIn: [linkedin.com/in/ulises-lazarte-82a9412ab](https://www.linkedin.com/in/ulises-lazarte-82a9412ab/) | GitHub: [github.com/GriffithFan](https://github.com/GriffithFan)  
 Portfolio: [portfolio-mocha-three-38.vercel.app](https://portfolio-mocha-three-38.vercel.app)
 
