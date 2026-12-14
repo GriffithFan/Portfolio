@@ -7,10 +7,10 @@
 > distingue. Lo que sí distingue es el cruce: alguien que **coordina la operación y
 > además construye el software que la gestiona**. Eso es difícil de copiar.
 >
-> También se sacó toda mención a **el cliente**: THNET le presta servicios, no hay
+> También se sacó toda mención al **cliente principal**: THNET le presta servicios, no hay
 > relación contractual directa. Afirmarla en el perfil es verificable y, si falla, se
-> lleva puesta la credibilidad de todo lo demás. Misma regla para un organismo, una comitente,
-> una comitente, el un organismo y el fabricante: **el empleador va con nombre; los
+> lleva puesta la credibilidad de todo lo demás. Misma regla para los organismos,
+> las comitentes y el fabricante de los equipos: **el empleador va con nombre; los
 > clientes se describen por sector.**
 
 ---
@@ -113,7 +113,7 @@ Stack: Next.js, TypeScript, PostgreSQL (Prisma), Python, Leaflet. Desplegado en
 VPS con nginx y Docker, incluyendo respaldos y monitoreo.
 ```
 
-Sin logo de el cliente, sin "vendido", y **sin "16 días de inicio a producción"**: esa
+Sin logo del cliente, sin "vendido", y **sin "16 días de inicio a producción"**: esa
 frase subvende meses de trabajo real y a alguien técnico le suena a apurado.
 
 ### Automatización de infraestructura de red
@@ -182,7 +182,7 @@ no se nombra.
 
 - ✅ "La empresa terminó comercializándolo a un cliente del sector."
 - ✅ "Desarrollado dentro de la empresa, que después lo comercializó."
-- ❌ "Sistema vendido a el cliente" — falso en las dos mitades: ni lo vendiste vos
+- ❌ "Sistema vendido a <cliente> S.A." — falso en las dos mitades: ni lo vendiste vos
   ni corresponde nombrar al comprador.
 
 Decirlo suma: no es solo "está en producción", es que **tuvo valor comercial
@@ -201,5 +201,5 @@ freelance.
 - Reasignar *Salesforce.com* e *Implementación de Salesforce.com* a THNET **antes** de
   borrar la experiencia "Automation Engineer", o quedan huérfanas.
 - Portada nueva: `linkedin-cover.html`, en esta misma carpeta.
-- `CV-Ulises-Lazarte.md` arrastra los mismos problemas (el cliente, "Full Stack Developer",
+- `CV-Ulises-Lazarte.md` arrastra los mismos problemas (nombre del cliente, "Full Stack Developer",
   los 16 días). Falta actualizarlo.
