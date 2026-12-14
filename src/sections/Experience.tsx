@@ -43,6 +43,7 @@ const experiences: ExperienceItem[] = [
   {
     id: 3,
     role: "Armado, reparación y venta de equipos",
+    company: "MikkaHard",
     period: "Ene 2024 — Jun 2024",
     summary: "Venta de componentes y de computadoras armadas a medida, con el servicio técnico de reparación y mantenimiento.",
     highlights: [

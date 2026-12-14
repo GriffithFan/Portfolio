@@ -40,7 +40,7 @@ Soporte a tiempo completo a los técnicos en campo, y construcción desde cero d
 - Desarrollo inicial del sistema de gestión de operaciones y de los scripts de automatización, a partir de los problemas que aparecían en la mesa.
 - Integraciones con el CRM del cliente y automatización de la carga de datos.
 
-### Armado, reparación y venta de equipos
+### Armado, reparación y venta de equipos | MikkaHard
 **Ene 2024 – Jun 2024**
 
 Venta de componentes y de computadoras armadas a medida, con el servicio técnico de reparación y mantenimiento.
