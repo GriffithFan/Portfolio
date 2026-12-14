@@ -192,6 +192,8 @@ escuelas, de técnicos y códigos de predio. Lo mismo vale para el control de fl
 | Portada del perfil | `docs/linkedin-cover.png` | 1584 × 396 |
 | Imagen del posteo 1 | `docs/linkedin-post-01-imagen.png` | 2400 × 3000 (4:5) |
 | Vista previa del portfolio | `public/og-image.png` (ya en el sitio) | 1200 × 630 |
+| Vista previa del repo del caso | `docs/github-social-caso.png` | 1280 × 640 |
+| Vista previa del repo del portfolio | `docs/github-social-portfolio.png` | 1280 × 640 |
 
 Las tres comparten paleta y tipografías con el sitio (Newsreader + IBM Plex, papel cálido,
 acento terracota). Quien salte del posteo al perfil y del perfil al portfolio reconoce el
@@ -209,8 +211,9 @@ recortar una foto grupal.
 Tres ítems, en este orden. Las imágenes salen solas:
 
 1. **El portfolio** — toma la `og-image.png` del sitio.
-2. **El caso de estudio** — GitHub arma una tarjeta automática. Se puede reemplazar por una
-   propia en *Settings → Social preview* (1280 × 640).
+2. **El caso de estudio** — subir `docs/github-social-caso.png` en el repo, en
+   *Settings → General → Social preview*. Reemplaza la tarjeta genérica de GitHub y es la
+   que va a mostrar LinkedIn. **Hay que hacerlo a mano: GitHub no tiene API para esto.**
 3. **El CV en PDF** — se sube como documento; LinkedIn muestra la primera página.
 
 ### Experiencia
@@ -231,6 +234,21 @@ invertir ahí. Lo justo:
 - **Control de flota:** vacío, sólo texto. Patentes y deudas no se publican.
 - **Habilitación documental:** vacío.
 - **Sitio de MikkaHard:** captura del sitio.
+
+### Orden de subida
+
+1. **Repo del caso de estudio** → Settings → General → Social preview →
+   `docs/github-social-caso.png`.
+2. **Repo del portfolio** → lo mismo con `docs/github-social-portfolio.png`.
+3. **Foto de perfil** (si hay una nueva), y recién después la **portada**
+   `docs/linkedin-cover.png`.
+4. **Los textos del perfil**: titular, Acerca de, los tres puestos, proyectos.
+5. **Destacado**: portfolio, caso de estudio, CV.
+6. **El posteo**, con `docs/linkedin-post-01-imagen.png`.
+
+Los pasos 3 a 5 se hacen con "Compartir actualizaciones del perfil con tu red" **apagado**;
+el detalle está en `linkedin-como-aplicarlo.md`. Los 1 y 2 van primero porque el posteo y
+Destacado enlazan esos repos: si se suben después, LinkedIn ya cacheó la tarjeta vieja.
 
 ### La única inversión que cambiaría el perfil
 

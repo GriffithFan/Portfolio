@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Vistas previas de GitHub</title>
+<!--
+  Tarjetas "Social preview" de los repos publicos (Settings -> Social preview).
+  Medida que pide GitHub: 1280 x 640.
+
+  Se ven chicas en los desplegables de LinkedIn, Slack y X, asi que el tipo es
+  grande y hay pocas palabras a proposito.
+
+  Exportar: abrir con ?card=caso o ?card=portfolio y capturar a 1280x640.
+  Misma paleta y tipografias que el sitio, la portada y la imagen del posteo.
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --paper:#f6f5f1; --ink:#161614; --muted:#585752;
+    --faint:#84837d; --line:#d6d4cb; --accent:#c2410c;
+  }
+  body{
+    display:flex;flex-direction:column;align-items:center;gap:24px;
+    padding:32px;background:#1a1a18;font-family:'IBM Plex Sans',system-ui,sans-serif;
+  }
+  .card{
+    width:1280px;height:640px;background:var(--paper);color:var(--ink);
+    padding:84px 88px;display:flex;flex-direction:column;position:relative;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+    font-size:21px;letter-spacing:.06em;color:var(--faint);
+  }
+  h1{
+    font-family:'Newsreader',Georgia,serif;font-weight:400;
+    font-size:82px;line-height:1.04;letter-spacing:-.015em;
+    margin-top:38px;text-wrap:balance;
+  }
+  .sub{
+    font-size:30px;line-height:1.45;color:var(--muted);
+    margin-top:30px;max-width:46ch;
+  }
+  .regla{width:104px;height:4px;background:var(--accent);margin-top:auto}
+  .pie{
+    display:flex;gap:16px;align-items:center;margin-top:30px;flex-wrap:wrap;
+    font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+    font-size:21px;color:var(--faint);
+  }
+  .pie b{color:var(--ink);font-weight:500}
+  .sep{color:var(--line)}
+  .nota{color:#a6a59e;font-size:14px;font-family:'IBM Plex Mono',monospace}
+  body.export{padding:0;gap:0;background:var(--paper)}
+  body.export .nota,body.export .card.oculto{display:none}
+</style>
+</head>
+<body>
+
+<div class="card" data-card="caso">
+  <div class="eyebrow">github.com/GriffithFan</div>
+  <h1>Carrot — caso de estudio</h1>
+  <p class="sub">Nueve decisiones de arquitectura de un sistema en producción,
+  con lo que costó cada una.</p>
+  <div class="regla"></div>
+  <div class="pie">
+    <span>Sin código</span><span class="sep">·</span>
+    <span>Sin datos del cliente</span><span class="sep">·</span>
+    <b>Ulises Lazarte</b>
+  </div>
+</div>
+
+<div class="card" data-card="portfolio">
+  <div class="eyebrow">github.com/GriffithFan</div>
+  <h1>Ulises Lazarte</h1>
+  <p class="sub">Coordino operaciones de campo y escribo los sistemas
+  que las gestionan.</p>
+  <div class="regla"></div>
+  <div class="pie">
+    <span>React</span><span class="sep">·</span>
+    <span>TypeScript</span><span class="sep">·</span>
+    <span>Vite</span><span class="sep">·</span>
+    <span>Tailwind</span>
+  </div>
+</div>
+
+<p class="nota">1280 × 640 — abrir con ?card=caso o ?card=portfolio para exportar</p>
+
+<script>
+  var m = location.search.match(/card=(\w+)/);
+  if (m) {
+    document.body.classList.add('export');
+    document.querySelectorAll('.card').forEach(function (c) {
+      if (c.dataset.card !== m[1]) c.classList.add('oculto');
+    });
+  }
+</script>
+</body>
+</html>
