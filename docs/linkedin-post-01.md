@@ -65,7 +65,32 @@ Lo que me quedó: el supuesto no se apoyaba en el contrato, se apoyaba en los da
 Escribí esta y ocho decisiones más, con lo que costó cada una, en un caso de estudio público. Sin código y sin datos del cliente:
 github.com/GriffithFan/carrot-caso-de-estudio
 
-#Arquitectura #Backend #PostgreSQL
+#ArquitecturaDeSoftware #Backend #PostgreSQL
+```
+
+---
+
+## La imagen
+
+**Archivo:** `docs/linkedin-post-01-imagen.png` (2400×3000, relación 4:5).
+**Fuente editable:** `docs/linkedin-post-01-imagen.html` — se regenera con Chrome:
+
+```text
+chrome --headless --disable-gpu --hide-scrollbars --force-device-scale-factor=2 \
+  --window-size=1200,1500 --screenshot=docs/linkedin-post-01-imagen.png \
+  file:///<ruta>/docs/linkedin-post-01-imagen.html
+```
+
+Usa la misma paleta y tipografía que el portfolio, así que si alguien entra al sitio después
+de ver el posteo, reconoce el mismo mundo. El número de predio es inventado.
+
+**Texto alternativo** (LinkedIn lo pide en "Agregar texto alternativo"):
+
+```text
+Diagrama en dos partes. Arriba, "antes": dos filas con el mismo código de predio y trabajos
+distintos apuntan a un único registro, y una nota en naranja avisa que el segundo pisa al
+primero y se pierde el técnico que lo resolvió. Abajo, "después": cada fila combina predio
+más incidencia y apunta a su propio registro.
 ```
 
 ---
