@@ -21,10 +21,11 @@ const experiences: ExperienceItem[] = [
       "Planificación de salidas y carga de cronogramas para proyectos de conectividad en escuelas de todo el país.",
       "Desarrollo y mantenimiento del sistema de gestión de operaciones que el equipo usa a diario: estados, evidencias, cronogramas, reportes semanales de facturación, generación automática de actas y tableros de rendimiento. Next.js, TypeScript, PostgreSQL y Python, desplegado en VPS propio. El sistema fue comercializado por la empresa a un cliente del sector.",
       "Integraciones con el CRM del cliente y automatización de la carga de datos.",
+      "Habilitación documental de las cuadrillas ante los portales de los clientes: pólizas, declaraciones juradas de personal y vehículos, matrículas de higiene y seguridad, capacitaciones y exámenes médicos. Diagnóstico de rechazos, correspondencia formal con el organismo auditor y control de vencimientos para que no se corte el ingreso a obra.",
       "Administración y carga de datos para un proyecto de infraestructura de transporte.",
       "Soporte a instaladores y técnicos de mantenimiento en campo.",
     ],
-    technologies: ["Gestión de operaciones", "Automatización de procesos", "Next.js", "TypeScript", "PostgreSQL", "Python"]
+    technologies: ["Gestión de operaciones", "Habilitación documental", "Automatización de procesos", "Next.js", "TypeScript", "PostgreSQL", "Python"]
   }
 ]
 
