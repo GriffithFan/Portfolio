@@ -6,7 +6,7 @@ const Hero = () => {
   return (
     <section id="top" className="max-w-page mx-auto px-5 md:px-8 pt-14 pb-16 md:pt-28 md:pb-24">
       <p className="label mb-8 md:mb-10">
-        Buenos Aires · THNET, desde nov. 2024
+        Buenos Aires · THNET, desde jul. 2024
       </p>
 
       <h1 className="font-serif text-5xl sm:text-6xl md:text-8xl tracking-tight leading-[0.95] mb-8 md:mb-10">

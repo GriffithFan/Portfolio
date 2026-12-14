@@ -15,6 +15,13 @@ export interface SkillGroup {
   items: string[]
 }
 
+export interface Education {
+  title: string
+  institution: string
+  period: string
+  detail?: string
+}
+
 export interface PublicRepo {
   name: string
   description: string
@@ -37,7 +44,7 @@ export const about: string[] = [
   "Empecé en mesa de ayuda dando soporte a instaladores y técnicos de mantenimiento de redes en campo. Ahí aprendí dónde se rompen los procesos de verdad: cronogramas que no llegan, evidencias que se pierden, trabajo hecho que nadie puede facturar porque no quedó registrado. Hoy coordino salidas, planificación y carga de cronogramas para proyectos de conectividad en escuelas de todo el país, y llevo la habilitación documental de las cuadrillas ante los portales de los clientes, que es lo que decide si una obra arranca el lunes o se frena en la puerta.",
   "Esa experiencia se volvió software. Desarrollé y mantengo en producción el sistema de gestión de operaciones que usa el equipo todos los días: reparto de trabajo por cuadrilla, seguimiento de estados, evidencias, cronogramas, reportes semanales de facturación, generación automática de actas y tableros de rendimiento. Está construido con Next.js, TypeScript, PostgreSQL y Python, corre en un VPS propio y lo sostengo yo: desde el modelo de datos y los permisos hasta el despliegue, los respaldos y el monitoreo. La empresa terminó comercializándolo a un cliente del sector.",
   "Alrededor de eso hay una constante: automatizar lo repetitivo. Scrapers, integraciones con CRM, generadores de documentos, aplicaciones de escritorio, apps móviles y scripts que le ahorran horas a gente que no debería estar copiando datos a mano.",
-  "Mi formación es de técnico electromecánico, y eso se nota: entiendo la instalación física, no solo el sistema que la registra. Puedo leer un plano, diseñar una pieza y mandarla a imprimir en 3D, y después escribir el software que la administra.",
+  "Soy Técnico Universitario en Programación por la UTN y, antes de eso, técnico electromecánico. Esa primera formación se nota: entiendo la instalación física, no solo el sistema que la registra. Puedo leer un plano, diseñar una pieza y mandarla a imprimir en 3D, y después escribir el software que la administra.",
   "Actualmente me estoy formando en Odoo para llevar la gestión comercial al mismo lugar que ya llevé la operativa.",
 ]
 
@@ -93,6 +100,27 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Base técnica",
     items: ["Técnico electromecánico", "Lectura de planos", "Diseño e impresión 3D"],
+  },
+]
+
+export const education: Education[] = [
+  {
+    title: "Técnico Universitario en Programación",
+    institution: "Universidad Tecnológica Nacional (UTN)",
+    period: "2023 — 2025",
+    detail: "Título obtenido.",
+  },
+  {
+    title: "Desarrollo Full Stack y Python",
+    institution: "Mastermind — Nate Gentile",
+    period: "2022 — 2024",
+    detail: "Formación complementaria.",
+  },
+  {
+    title: "Técnico Electromecánico",
+    institution: "Escuela técnica",
+    period: "2018",
+    detail: "Secundario completo, orientación en Automatización.",
   },
 ]
 

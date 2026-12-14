@@ -13,19 +13,32 @@ interface ExperienceItem {
 const experiences: ExperienceItem[] = [
   {
     id: 1,
-    role: "Desarrollador · Coordinación de Operaciones Técnicas",
+    role: "Coordinación de Operaciones Técnicas · Desarrollo",
     company: "THNET",
-    period: "Nov 2024 — Actualidad",
+    period: "Jul 2026 — Actualidad",
     summary: "Coordino el trabajo de cuadrillas de técnicos de redes en campo y desarrollo los sistemas internos con los que se gestiona.",
     highlights: [
       "Planificación de salidas y carga de cronogramas para proyectos de conectividad en escuelas de todo el país.",
-      "Desarrollo y mantenimiento del sistema de gestión de operaciones que el equipo usa a diario: estados, evidencias, cronogramas, reportes semanales de facturación, generación automática de actas y tableros de rendimiento. Next.js, TypeScript, PostgreSQL y Python, desplegado en VPS propio. El sistema fue comercializado por la empresa a un cliente del sector.",
-      "Integraciones con el CRM del cliente y automatización de la carga de datos.",
+      "Reparto del trabajo entre cuadrillas por cercanía geográfica y capacidad, y seguimiento de lo facturable.",
       "Habilitación documental de las cuadrillas ante los portales de los clientes: pólizas, declaraciones juradas de personal y vehículos, matrículas de higiene y seguridad, capacitaciones y exámenes médicos. Diagnóstico de rechazos, correspondencia formal con el organismo auditor y control de vencimientos para que no se corte el ingreso a obra.",
       "Administración y carga de datos para un proyecto de infraestructura de transporte.",
-      "Soporte a instaladores y técnicos de mantenimiento en campo.",
+      "Sigo desarrollando y manteniendo los sistemas internos, y atiendo consultas puntuales de los técnicos en campo.",
     ],
-    technologies: ["Gestión de operaciones", "Habilitación documental", "Automatización de procesos", "Next.js", "TypeScript", "PostgreSQL", "Python"]
+    technologies: ["Gestión de operaciones", "Habilitación documental", "Planificación", "Next.js", "TypeScript", "PostgreSQL"]
+  },
+  {
+    id: 2,
+    role: "Mesa de ayuda · Desarrollo de sistemas internos",
+    company: "THNET",
+    period: "Jul 2024 — Jul 2026",
+    summary: "Soporte a instaladores y técnicos de mantenimiento de redes en campo, y en paralelo el desarrollo de los sistemas con los que ese trabajo se gestiona.",
+    highlights: [
+      "Soporte diario a instaladores y técnicos en campo. Ahí aprendí dónde se rompen los procesos de verdad: cronogramas que no llegan, evidencias que se pierden, trabajo hecho que nadie puede facturar porque no quedó registrado.",
+      "Construí desde cero el sistema de gestión de operaciones que el equipo usa a diario: estados, evidencias, cronogramas, reportes semanales de facturación, generación automática de actas y tableros de rendimiento. Next.js, TypeScript, PostgreSQL y Python, desplegado en VPS propio. La empresa terminó comercializándolo a un cliente del sector.",
+      "Integraciones con el CRM del cliente y automatización de la carga y transformación de datos.",
+      "Scripts y herramientas de línea de comandos para relevamientos, inventario y reportes que antes se hacían a mano.",
+    ],
+    technologies: ["Mesa de ayuda", "Next.js", "TypeScript", "PostgreSQL", "Prisma", "Python", "Selenium"]
   }
 ]
 
