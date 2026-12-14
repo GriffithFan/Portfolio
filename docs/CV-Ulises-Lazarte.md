@@ -20,8 +20,8 @@ Técnico electromecánico: entiendo la instalación física, no solo el software
 
 ## EXPERIENCIA
 
-### Desarrollador · Coordinación de Operaciones Técnicas | THNET
-**Nov 2024 – Actualidad**
+### Coordinación de Operaciones Técnicas · Desarrollo | THNET
+**Jul 2026 – Actualidad**
 
 Coordino el trabajo de cuadrillas de técnicos de redes en campo y desarrollo los sistemas internos con los que se gestiona.
 
@@ -29,7 +29,16 @@ Coordino el trabajo de cuadrillas de técnicos de redes en campo y desarrollo lo
 - Desarrollo y mantenimiento del sistema de gestión de operaciones que el equipo usa a diario: estados, evidencias, cronogramas, reportes semanales de facturación, generación automática de actas y tableros de rendimiento. Next.js, TypeScript, PostgreSQL y Python, desplegado en VPS propio. El sistema fue comercializado por la empresa a un cliente del sector.
 - Integraciones con el CRM del cliente y automatización de la carga de datos.
 - Administración y carga de datos para un proyecto de infraestructura de transporte.
-- Soporte a instaladores y técnicos de mantenimiento en campo.
+- Atención de consultas puntuales de los técnicos en campo.
+
+### Mesa de ayuda · Desarrollo de sistemas internos | THNET
+**Jul 2024 – Jul 2026**
+
+Soporte a tiempo completo a los técnicos en campo, y construcción desde cero de los sistemas que después pasaron a sostener la operación.
+
+- Mesa de ayuda para instaladores y técnicos de mantenimiento, con diagnóstico remoto de la red de cada sitio.
+- Desarrollo inicial del sistema de gestión de operaciones y de los scripts de automatización, a partir de los problemas que aparecían en la mesa.
+- Integraciones con el CRM del cliente y automatización de la carga de datos.
 
 ---
 
@@ -37,11 +46,19 @@ Coordino el trabajo de cuadrillas de técnicos de redes en campo y desarrollo lo
 
 **Sistema de gestión de operaciones de campo** — en producción, usado a diario por el equipo  
 Reparto de trabajo por cuadrilla y seguimiento de estados sobre miles de sitios, evidencias, cronogramas, actas automáticas en Word, facturación semanal y tableros por técnico. Desarrollado dentro de THNET, que después lo comercializó a un cliente del sector.  
-*Next.js, TypeScript, PostgreSQL (Prisma), Python, Leaflet, nginx, PM2*
+*Next.js, TypeScript, PostgreSQL (Prisma), Python, Leaflet, Docker, nginx*
+
+**Control de flota e infracciones de tránsito** — proyecto interno, versión 0.1.0  
+Guarda el historial de entregas y devoluciones de los autos y atribuye cada multa a quien tenía el auto en el momento del hecho, con confirmación humana. 94 pruebas automáticas: 51 unitarias y 43 de integración contra una base PostgreSQL real, con lint, tipos, pruebas y compilación en cada pull request. La integridad no depende sólo de la aplicación: una restricción de PostgreSQL impide que un mismo auto tenga dos asignaciones superpuestas.  
+*Next.js, TypeScript, PostgreSQL (Prisma), Vitest, Docker, GitHub Actions*
+
+**Habilitación documental de contratistas en obra**  
+Gestión de la documentación de higiene y seguridad de las cuadrillas ante los portales de habilitación de los clientes: altas de personal, constancias, vencimientos y coordinación con las partes de cada obra. Es lo que decide si una cuadrilla entra el lunes o se frena en la puerta.  
+*Portales de habilitación, Res. SRT 37/2010, control de vencimientos*
 
 **Plataforma de operaciones en campo white-label**  
 Para contratistas de infraestructura de red: reparte trabajo entre cuadrillas, sigue el estado de cada sitio, guarda la evidencia y liquida lo facturable. Revendible bajo la marca del comprador desde un único archivo de configuración.  
-*Next.js, TypeScript, PostgreSQL (Prisma), JWT, Leaflet, nginx, PM2*
+*Next.js, TypeScript, PostgreSQL (Prisma), JWT, Leaflet, Docker, nginx*
 
 **Suite de automatización de infraestructura de red**  
 Herramientas de línea de comandos para análisis WAN, gestión de dispositivos e inventario; integración con CRM, consultas SNMP, scraping y reportes automáticos.  
@@ -66,12 +83,15 @@ Catálogo, carrito, autenticación y pasarela de pagos, con panel administrativo
 - **Gestión de operaciones:** coordinación de cuadrillas en campo, planificación de salidas y cronogramas, administración y carga de datos de proyectos, soporte a instaladores y técnicos
 - **Automatización de procesos:** Python, scraping (Selenium), integración con CRM, generación automática de documentos, SNMP, scripts CLI
 - **Desarrollo de sistemas:** Next.js, React, TypeScript, Node.js, PostgreSQL, Prisma, PWA, Capacitor (Android)
-- **Infraestructura:** VPS Linux, nginx, PM2, respaldos y monitoreo, Git, Docker
+- **Infraestructura:** VPS Linux, Docker, nginx, GitHub Actions, respaldos y monitoreo, Git
 - **Base técnica:** lectura de planos, diseño e impresión 3D
 
 ---
 
 ## EDUCACIÓN
+
+**Tecnicatura en Programación** | 2023 – 2025  
+Universidad Tecnológica Nacional (UTN) - *Formación en fundamentos de programación, bases de datos y desarrollo de software*
 
 **Técnico Electromecánico** | 2018  
 Orientación en Automatización  

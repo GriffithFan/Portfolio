@@ -110,7 +110,7 @@ dentro de la empresa, que después lo comercializó a un cliente del sector.
 • Roles y permisos, auditoría de cambios, notificaciones push y PWA
 
 Stack: Next.js, TypeScript, PostgreSQL (Prisma), Python, Leaflet. Desplegado en
-VPS con nginx y PM2, incluyendo respaldos y monitoreo.
+VPS con nginx y Docker, incluyendo respaldos y monitoreo.
 ```
 
 Sin logo de el cliente, sin "vendido", y **sin "16 días de inicio a producción"**: esa
