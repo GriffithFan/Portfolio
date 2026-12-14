@@ -3,7 +3,7 @@ import Section from '../components/Section'
 interface ExperienceItem {
   id: number
   role: string
-  company: string
+  company?: string
   period: string
   summary: string
   highlights: string[]
@@ -33,12 +33,24 @@ const experiences: ExperienceItem[] = [
     period: "Jul 2024 — Jul 2026",
     summary: "Soporte a instaladores y técnicos de mantenimiento de redes en campo, y en paralelo el desarrollo de los sistemas con los que ese trabajo se gestiona.",
     highlights: [
-      "Soporte diario a instaladores y técnicos en campo. Ahí aprendí dónde se rompen los procesos de verdad: cronogramas que no llegan, evidencias que se pierden, trabajo hecho que nadie puede facturar porque no quedó registrado.",
+      "Soporte diario a instaladores y técnicos en campo, que es donde se ven los problemas antes que en ningún tablero: el cronograma que no llegó, la evidencia que se perdió, el trabajo hecho que no se puede facturar porque no quedó registrado.",
       "Construí desde cero el sistema de gestión de operaciones que el equipo usa a diario: estados, evidencias, cronogramas, reportes semanales de facturación, generación automática de actas y tableros de rendimiento. Next.js, TypeScript, PostgreSQL y Python, desplegado en VPS propio. La empresa terminó comercializándolo a un cliente del sector.",
       "Integraciones con el CRM del cliente y automatización de la carga y transformación de datos.",
       "Scripts y herramientas de línea de comandos para relevamientos, inventario y reportes que antes se hacían a mano.",
     ],
     technologies: ["Mesa de ayuda", "Next.js", "TypeScript", "PostgreSQL", "Prisma", "Python", "Selenium"]
+  },
+  {
+    id: 3,
+    role: "Armado, reparación y venta de equipos",
+    period: "Ene 2024 — Jun 2024",
+    summary: "Venta de componentes y de computadoras armadas a medida, con el servicio técnico de reparación y mantenimiento.",
+    highlights: [
+      "Armado de equipos a medida: elección de componentes compatibles según el uso y el presupuesto de cada cliente, montaje y puesta a punto.",
+      "Diagnóstico y reparación de fallas de hardware, recambio de piezas, limpieza y mantenimiento preventivo.",
+      "Instalación de sistema operativo, controladores y software antes de la entrega, y asesoramiento sobre qué equipo convenía para cada uso.",
+    ],
+    technologies: ["Hardware de PC", "Diagnóstico de fallas", "Armado a medida", "Atención al cliente"]
   }
 ]
 
@@ -50,7 +62,7 @@ const Experience = () => {
           <article key={exp.id} className="py-10 md:py-14 grid md:grid-cols-12 gap-y-5 md:gap-x-12">
             <div className="md:col-span-4">
               <p className="font-mono text-sm text-faint mb-3">{exp.period}</p>
-              <p className="text-lg font-medium">{exp.company}</p>
+              {exp.company && <p className="text-lg font-medium">{exp.company}</p>}
             </div>
 
             <div className="md:col-span-8">

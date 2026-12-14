@@ -17,13 +17,11 @@ export default function GitHubActivity() {
               href={repo.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-baseline justify-between gap-4 py-3"
+              className="group grid sm:grid-cols-[minmax(0,13rem)_1fr_auto] items-baseline gap-x-5 gap-y-1 py-3"
             >
-              <span className="min-w-0">
-                <span className="font-mono text-sm group-hover:text-accent transition-colors">{repo.name}</span>
-                <span className="block sm:inline sm:ml-3 text-sm text-muted">{repo.description}</span>
-              </span>
-              <span className="label shrink-0">{repo.language}</span>
+              <span className="font-mono text-sm group-hover:text-accent transition-colors">{repo.name}</span>
+              <span className="text-sm text-muted min-w-0">{repo.description}</span>
+              <span className="label sm:text-right">{repo.language}</span>
             </a>
           </li>
         ))}

@@ -14,7 +14,7 @@ Coordino operaciones de técnicos de redes en campo en THNET y desarrollo los si
 
 Construí y mantengo en producción el sistema de gestión que usa el equipo a diario: cronogramas, evidencias, facturación semanal, actas automáticas y tableros. Next.js, TypeScript, PostgreSQL, Python, desplegado y sostenido por mí.
 
-Técnico electromecánico: entiendo la instalación física, no solo el software que la registra. Ampliando hacia Odoo.
+Técnico en Programación (UTN) y técnico electromecánico: entiendo la instalación física además del software que la registra. Ahora, Odoo.
 
 ---
 
@@ -39,6 +39,15 @@ Soporte a tiempo completo a los técnicos en campo, y construcción desde cero d
 - Mesa de ayuda para instaladores y técnicos de mantenimiento, con diagnóstico remoto de la red de cada sitio.
 - Desarrollo inicial del sistema de gestión de operaciones y de los scripts de automatización, a partir de los problemas que aparecían en la mesa.
 - Integraciones con el CRM del cliente y automatización de la carga de datos.
+
+### Armado, reparación y venta de equipos
+**Ene 2024 – Jun 2024**
+
+Venta de componentes y de computadoras armadas a medida, con el servicio técnico de reparación y mantenimiento.
+
+- Armado de equipos a medida: elección de componentes compatibles según el uso y el presupuesto de cada cliente, montaje y puesta a punto.
+- Diagnóstico y reparación de fallas de hardware, recambio de piezas, limpieza y mantenimiento preventivo.
+- Instalación de sistema operativo, controladores y software antes de la entrega, y asesoramiento en la venta.
 
 ---
 
@@ -90,8 +99,8 @@ Catálogo, carrito, autenticación y pasarela de pagos, con panel administrativo
 
 ## EDUCACIÓN
 
-**Tecnicatura en Programación** | 2023 – 2025  
-Universidad Tecnológica Nacional (UTN) - *Formación en fundamentos de programación, bases de datos y desarrollo de software*
+**Técnico en Programación** | 2023 – 2025  
+Universidad Tecnológica Nacional (UTN) - *Título obtenido*
 
 **Técnico Electromecánico** | 2018  
 Orientación en Automatización  

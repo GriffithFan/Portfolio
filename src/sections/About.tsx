@@ -5,15 +5,15 @@ import GitHubActivity from '../components/GitHubActivity'
 const highlights = [
   {
     title: 'Operaciones',
-    description: 'Coordinación de cuadrillas, planificación de salidas y cronogramas para proyectos de conectividad en escuelas de todo el país.',
+    description: 'Cuadrillas de técnicos de redes, planificación de salidas y cronogramas para proyectos de conectividad en escuelas de todo el país.',
   },
   {
     title: 'Desarrollo',
-    description: 'Sistema de gestión en producción, usado a diario por el equipo. Next.js, TypeScript, PostgreSQL y Python.',
+    description: 'Sistema de gestión en producción, usado a diario por el equipo, y la automatización alrededor. Next.js, TypeScript, PostgreSQL, Python.',
   },
   {
     title: 'Formación',
-    description: 'Técnico electromecánico. Ampliando hacia Odoo.',
+    description: 'Técnico en Programación (UTN) y técnico electromecánico. Ahora, Odoo.',
   },
 ]
 

@@ -3,7 +3,7 @@ import Section from '../components/Section'
 
 const Skills = () => {
   return (
-    <Section id="skills" title="Skills">
+    <Section id="skills" title="Herramientas">
       <dl className="border-t border-line">
         {skillGroups.map((group) => (
           <div key={group.title} className="py-6 md:py-7 border-b border-line grid md:grid-cols-12 gap-y-2 md:gap-x-12">
