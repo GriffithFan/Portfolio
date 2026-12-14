@@ -1,5 +1,7 @@
 # Portfolio - Ulises Lazarte
 
+[![CI](https://github.com/GriffithFan/Portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/GriffithFan/Portfolio/actions/workflows/ci.yml)
+
 Portfolio profesional desarrollado con React, TypeScript, Vite y Tailwind CSS.
 
 **Demo:** [portfolio-mocha-three-38.vercel.app](https://portfolio-mocha-three-38.vercel.app)
