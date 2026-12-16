@@ -132,7 +132,7 @@ de estudio, el de la tienda a la tienda en producción.
 
 Esta sección va arriba de todo, debajo del encabezado, y hoy no existe. Tres enlaces:
 
-1. El portfolio — `portfolio-mocha-three-38.vercel.app`
+1. El portfolio — `ulises-lazarte.vercel.app`
 2. El caso de estudio — `github.com/GriffithFan/carrot-caso-de-estudio`
 3. La tienda en producción — `tienda-de-ropa-online.vercel.app`
 
